@@ -1,0 +1,21 @@
+=========================================
+   CÓDIGOS DE CUPOM - SIMULADOR NOBRE
+=========================================
+
+Todos os cupons dão 25% de desconto no total.
+
+CÓDIGOS VÁLIDOS:
+-----------------------------------------
+NOBRE25        - Cupom padrão
+DESCONTO25     - Cupom padrão
+PARCEIRO25     - Para parceiros
+BEMVINDO25     - Novos clientes
+JANEIRO25      - Promocional de Janeiro
+FIDELIDADE25   - Clientes recorrentes
+INDICACAO25    - Quem foi indicado
+-----------------------------------------
+
+Para adicionar/remover cupons, edite:
+src/components/CouponField.tsx
+
+Linha ~10: const VALID_COUPONS = { ... }
