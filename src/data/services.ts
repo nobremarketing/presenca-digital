@@ -9,6 +9,7 @@ export const basePlan: BasePlan = {
         '8 a 12 postagens orgânicas para redes sociais',
         'Gestão completa dos anúncios (verba paga pelo cliente)',
         'Relatório simples mensal',
+        'Dashboard exclusivo com métricas e performance da sua marca',
         '4 a 6 criativos mensais (vídeos simples ou imagens)',
         'Anúncios rodando o mês inteiro no Instagram e Facebook',
         'Ajustes mensais conforme necessidade',
